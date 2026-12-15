@@ -10,6 +10,7 @@ interface Props {
   description: string;
   dates: string;
   tags: readonly string[];
+  tag?: string;
   image?: string;
   video?: string;
   /** Heavy animated image (e.g. a GIF). `image` is shown as its still poster; the animation loads on click. */
@@ -24,7 +25,7 @@ interface Props {
   className?: string;
 }
 
-export function ProjectCard({ title, href, description, dates, tags, image, video, animation, cover, featured, links, className }: Props) {
+export function ProjectCard({ title, href, description, dates, tags, tag, image, video, animation, cover, featured, links, className }: Props) {
   return (
     <article className={cn("project-card amb-sheet", featured && "project-card-featured", className)}>
       <div className="project-media">
@@ -59,6 +60,11 @@ export function ProjectCard({ title, href, description, dates, tags, image, vide
                 {link.type} <ArrowUpRight size={13} aria-hidden="true" />
               </a>
             ))}
+            {tag && (
+              <span className="inline-flex items-center rounded-full border border-primary/30 bg-primary/10 px-2 py-0.5 font-mono text-[10px] tracking-wide text-primary">
+                {tag}
+              </span>
+            )}
             {href && !links?.some((link) => link.href === href) && (
               <a href={href} target="_blank" rel="noopener noreferrer" className="text-link">Visit project <ArrowUpRight size={13} aria-hidden="true" /></a>
             )}

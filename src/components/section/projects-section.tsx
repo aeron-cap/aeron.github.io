@@ -16,6 +16,7 @@ export default function ProjectsSection({ kind, text }: { kind: "project" | "con
             description={project.description}
             dates={project.dates}
             tags={project.technologies}
+            tag={"tag" in project ? project.tag : undefined}
             image={project.image}
             video={project.video}
             animation={"animation" in project ? project.animation : undefined}

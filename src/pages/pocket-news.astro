@@ -1,0 +1,27 @@
+---
+export const prerender = true;
+import Layout from "@/layouts/Layout.astro";
+import { ArrowLeft, ArrowUpRight } from "lucide-react";
+---
+
+<Layout title="Pocket News - Down for migration" description="Pocket News is down for migration off AWS. Back soon.">
+  <main class="w-full flex items-center justify-center">
+    <div class="amb-sheet w-full max-w-lg p-8 sm:p-10 flex flex-col gap-4">
+      <p class="eyebrow">Pocket News</p>
+      <h1 class="text-3xl sm:text-4xl tracking-tight font-semibold text-foreground">
+        Down for migration<span class="text-primary">.</span>
+      </h1>
+      <p class="text-muted-foreground leading-relaxed">
+        I'm moving Pocket News off AWS. The site will be back once the migration is done.
+      </p>
+      <div class="project-meta pt-2 flex flex-wrap items-center gap-x-5 gap-y-2">
+        <a href="/" class="text-link">
+          <ArrowLeft size={13} aria-hidden="true" /> Back home
+        </a>
+        <a href="https://github.com/aeron-cap/pocket-news" target="_blank" rel="noopener noreferrer" class="text-link">
+          Source <ArrowUpRight size={13} aria-hidden="true" />
+        </a>
+      </div>
+    </div>
+  </main>
+</Layout>

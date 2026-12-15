@@ -62,7 +62,7 @@ export const DATA = {
     "Full-stack developer from the Philippines with 2+ years of professional experience, focused on backend systems, database performance, and DevOps. When existing tools don't fit, I build my own.",
   summary:
     "A developer with 2+ years of professional experience and 6 years of programming experience. I build things myself when the available ones don't suit my needs. Currently learning Go and software infrastructure.",
-  currentlyBuilding: "Pocket News",
+  currentlyBuilding: "Boidfetch",
   avatarUrl: "/picofme.webp",
   ogImage: "/og_image.png",
   // Portfolio order: what I build first, then where I've worked and studied.
@@ -240,6 +240,7 @@ export const DATA = {
       description:
         "A Go link aggregator that pulls tech news from multiple sources into one daily reading list, ranked by a Python WordNet scoring pipeline and stored in PostgreSQL. Feed fetching is locked down against SSRF: public URLs only, 8-second timeouts, and a 5 MiB response cap.",
       technologies: ["Go", "Python", "PostgreSQL", "React", "TypeScript", "AWS"],
+      tag: "Migrating off AWS",
       kind: "project",
       // Off while there are only two projects, so both cards share a row.
       featured: false,
